@@ -1,0 +1,246 @@
+CODMES,Metric,Value,Status
+202201.0,Gini,0.7143,Green
+202201.0,AUC,0.8571,Green
+202201.0,KS,0.7143,Green
+202201.0,Accuracy,0.7500,Green
+202201.0,Precision,0.2500,Red
+202201.0,Recall,0.5000,Yellow
+202201.0,F1 Score,0.3333,Red
+202202.0,Gini,0.5789,Green
+202202.0,AUC,0.7895,Green
+202202.0,KS,0.7895,Green
+202202.0,Accuracy,0.8000,Green
+202202.0,Precision,0.2000,Red
+202202.0,Recall,1.0000,Green
+202202.0,F1 Score,0.3333,Red
+202203.0,Gini,0.8000,Green
+202203.0,AUC,0.9000,Green
+202203.0,KS,0.9000,Green
+202203.0,Accuracy,0.8571,Green
+202203.0,Precision,0.0000,Red
+202203.0,Recall,0.0000,Red
+202203.0,F1 Score,0.0000,Red
+202204.0,Gini,0.8621,Green
+202204.0,AUC,0.9310,Green
+202204.0,KS,0.9310,Green
+202204.0,Accuracy,0.8333,Green
+202204.0,Precision,0.1667,Red
+202204.0,Recall,1.0000,Green
+202204.0,F1 Score,0.2857,Red
+202205.0,Gini,0.7667,Green
+202205.0,AUC,0.8833,Green
+202205.0,KS,0.8000,Green
+202205.0,Accuracy,0.7812,Green
+202205.0,Precision,0.1429,Red
+202205.0,Recall,0.5000,Yellow
+202205.0,F1 Score,0.2222,Red
+202206.0,Gini,0.5333,Green
+202206.0,AUC,0.7667,Green
+202206.0,KS,0.6000,Green
+202206.0,Accuracy,0.7812,Green
+202206.0,Precision,0.1429,Red
+202206.0,Recall,0.5000,Yellow
+202206.0,F1 Score,0.2222,Red
+202207.0,Gini,0.7692,Green
+202207.0,AUC,0.8846,Green
+202207.0,KS,0.8846,Green
+202207.0,Accuracy,0.8571,Green
+202207.0,Precision,0.2500,Red
+202207.0,Recall,0.5000,Yellow
+202207.0,F1 Score,0.3333,Red
+202208.0,Gini,0.3333,Green
+202208.0,AUC,0.6667,Yellow
+202208.0,KS,0.6667,Green
+202208.0,Accuracy,0.7857,Green
+202208.0,Precision,0.0000,Red
+202208.0,Recall,0.0000,Red
+202208.0,F1 Score,0.0000,Red
+202209.0,Gini,1.0000,Green
+202209.0,AUC,1.0000,Green
+202209.0,KS,1.0000,Green
+202209.0,Accuracy,0.8837,Green
+202209.0,Precision,0.1667,Red
+202209.0,Recall,1.0000,Green
+202209.0,F1 Score,0.2857,Red
+202210.0,Gini,0.6170,Green
+202210.0,AUC,0.8085,Green
+202210.0,KS,0.8085,Green
+202210.0,Accuracy,0.8125,Green
+202210.0,Precision,0.0000,Red
+202210.0,Recall,0.0000,Red
+202210.0,F1 Score,0.0000,Red
+202211.0,Gini,nan,Green
+202211.0,AUC,nan,Green
+202211.0,KS,nan,Green
+202211.0,Accuracy,0.9302,Green
+202211.0,Precision,0.0000,Red
+202211.0,Recall,0.0000,Red
+202211.0,F1 Score,0.0000,Red
+202212.0,Gini,nan,Green
+202212.0,AUC,nan,Green
+202212.0,KS,nan,Green
+202212.0,Accuracy,0.8182,Green
+202212.0,Precision,0.0000,Red
+202212.0,Recall,0.0000,Red
+202212.0,F1 Score,0.0000,Red
+202301.0,Gini,0.3021,Green
+202301.0,AUC,0.6510,Yellow
+202301.0,KS,0.5417,Green
+202301.0,Accuracy,0.6923,Yellow
+202301.0,Precision,0.0000,Red
+202301.0,Recall,0.0000,Red
+202301.0,F1 Score,0.0000,Red
+202302.0,Gini,0.3913,Green
+202302.0,AUC,0.6957,Yellow
+202302.0,KS,0.4257,Green
+202302.0,Accuracy,0.7403,Green
+202302.0,Precision,0.1667,Red
+202302.0,Recall,0.3750,Red
+202302.0,F1 Score,0.2308,Red
+202303.0,Gini,0.4093,Green
+202303.0,AUC,0.7047,Green
+202303.0,KS,0.5349,Green
+202303.0,Accuracy,0.8022,Green
+202303.0,Precision,0.0000,Red
+202303.0,Recall,0.0000,Red
+202303.0,F1 Score,0.0000,Red
+202304.0,Gini,0.8389,Green
+202304.0,AUC,0.9194,Green
+202304.0,KS,0.7778,Green
+202304.0,Accuracy,0.8701,Green
+202304.0,Precision,0.2727,Red
+202304.0,Recall,0.6000,Yellow
+202304.0,F1 Score,0.3750,Red
+202305.0,Gini,0.1523,Yellow
+202305.0,AUC,0.5761,Yellow
+202305.0,KS,0.3704,Yellow
+202305.0,Accuracy,0.8046,Green
+202305.0,Precision,0.0000,Red
+202305.0,Recall,0.0000,Red
+202305.0,F1 Score,0.0000,Red
+202306.0,Gini,0.5848,Green
+202306.0,AUC,0.7924,Green
+202306.0,KS,0.5524,Green
+202306.0,Accuracy,0.8353,Green
+202306.0,Precision,0.5385,Yellow
+202306.0,Recall,0.4667,Red
+202306.0,F1 Score,0.5000,Yellow
+202307.0,Gini,0.1706,Yellow
+202307.0,AUC,0.5853,Yellow
+202307.0,KS,0.3147,Yellow
+202307.0,Accuracy,0.8219,Green
+202307.0,Precision,0.1000,Red
+202307.0,Recall,0.2000,Red
+202307.0,F1 Score,0.1333,Red
+202308.0,Gini,0.2608,Yellow
+202308.0,AUC,0.6304,Yellow
+202308.0,KS,0.3276,Yellow
+202308.0,Accuracy,0.8790,Green
+202308.0,Precision,0.1818,Red
+202308.0,Recall,0.2500,Red
+202308.0,F1 Score,0.2105,Red
+202309.0,Gini,0.2896,Yellow
+202309.0,AUC,0.6448,Yellow
+202309.0,KS,0.2986,Yellow
+202309.0,Accuracy,0.8261,Green
+202309.0,Precision,0.2667,Red
+202309.0,Recall,0.3077,Red
+202309.0,F1 Score,0.2857,Red
+202310.0,Gini,0.1518,Yellow
+202310.0,AUC,0.5759,Yellow
+202310.0,KS,0.2129,Yellow
+202310.0,Accuracy,0.7965,Green
+202310.0,Precision,0.1333,Red
+202310.0,Recall,0.1667,Red
+202310.0,F1 Score,0.1481,Red
+202311.0,Gini,0.6702,Green
+202311.0,AUC,0.8351,Green
+202311.0,KS,0.5456,Green
+202311.0,Accuracy,0.9160,Green
+202311.0,Precision,0.2222,Red
+202311.0,Recall,0.4000,Red
+202311.0,F1 Score,0.2857,Red
+202312.0,Gini,0.2396,Yellow
+202312.0,AUC,0.6198,Yellow
+202312.0,KS,0.4167,Green
+202312.0,Accuracy,0.8800,Green
+202312.0,Precision,0.1000,Red
+202312.0,Recall,0.2500,Red
+202312.0,F1 Score,0.1429,Red
+202401.0,Gini,0.0833,Yellow
+202401.0,AUC,0.5417,Yellow
+202401.0,KS,0.2778,Yellow
+202401.0,Accuracy,0.7750,Green
+202401.0,Precision,0.0000,Red
+202401.0,Recall,0.0000,Red
+202401.0,F1 Score,0.0000,Red
+202402.0,Gini,0.1667,Yellow
+202402.0,AUC,0.5833,Yellow
+202402.0,KS,0.3333,Yellow
+202402.0,Accuracy,0.8000,Green
+202402.0,Precision,0.2500,Red
+202402.0,Recall,0.5000,Yellow
+202402.0,F1 Score,0.3333,Red
+202403.0,Gini,nan,Green
+202403.0,AUC,nan,Green
+202403.0,KS,nan,Green
+202403.0,Accuracy,0.9000,Green
+202403.0,Precision,0.0000,Red
+202403.0,Recall,0.0000,Red
+202403.0,F1 Score,0.0000,Red
+202404.0,Gini,-0.1579,Red
+202404.0,AUC,0.4211,Red
+202404.0,KS,0.4211,Green
+202404.0,Accuracy,0.8500,Green
+202404.0,Precision,0.0000,Red
+202404.0,Recall,0.0000,Red
+202404.0,F1 Score,0.0000,Red
+202405.0,Gini,nan,Green
+202405.0,AUC,nan,Green
+202405.0,KS,nan,Green
+202405.0,Accuracy,0.8800,Green
+202405.0,Precision,0.0000,Red
+202405.0,Recall,0.0000,Red
+202405.0,F1 Score,0.0000,Red
+202406.0,Gini,nan,Green
+202406.0,AUC,nan,Green
+202406.0,KS,nan,Green
+202406.0,Accuracy,0.8750,Green
+202406.0,Precision,0.0000,Red
+202406.0,Recall,0.0000,Red
+202406.0,F1 Score,0.0000,Red
+202407.0,Gini,nan,Green
+202407.0,AUC,nan,Green
+202407.0,KS,nan,Green
+202407.0,Accuracy,0.9444,Green
+202407.0,Precision,0.0000,Red
+202407.0,Recall,0.0000,Red
+202407.0,F1 Score,0.0000,Red
+202408.0,Gini,nan,Green
+202408.0,AUC,nan,Green
+202408.0,KS,nan,Green
+202408.0,Accuracy,0.9000,Green
+202408.0,Precision,0.0000,Red
+202408.0,Recall,0.0000,Red
+202408.0,F1 Score,0.0000,Red
+202409.0,Gini,nan,Green
+202409.0,AUC,nan,Green
+202409.0,KS,nan,Green
+202409.0,Accuracy,1.0000,Green
+202409.0,Precision,0.0000,Red
+202409.0,Recall,0.0000,Red
+202409.0,F1 Score,0.0000,Red
+202410.0,Gini,nan,Green
+202410.0,AUC,nan,Green
+202410.0,KS,nan,Green
+202410.0,Accuracy,0.8857,Green
+202410.0,Precision,0.0000,Red
+202410.0,Recall,0.0000,Red
+202410.0,F1 Score,0.0000,Red
+202411.0,Gini,nan,Green
+202411.0,AUC,nan,Green
+202411.0,KS,nan,Green
+202411.0,Accuracy,0.8571,Green
+202411.0,Precision,0.0000,Red
+202411.0,Recall,0.0000,Red
+202411.0,F1 Score,0.0000,Red
